@@ -1,6 +1,6 @@
 {
  "track": "AI 工程師的基礎到實戰",
- "updated": "2026-11-22",
+ "updated": "2026-11-29",
  "weeks": [
   {
    "week": 1,
@@ -64,7 +64,7 @@
     "資料最小化與隱私說明",
     "成本與用量上限"
    ],
-   "status": "current"
+   "status": "done"
   },
   {
    "week": 7,
@@ -74,7 +74,7 @@
     "VLA 與世界模型",
     "機器人評測怎麼讀"
    ],
-   "status": "next"
+   "status": "done"
   },
   {
    "week": 8,
@@ -84,7 +84,7 @@
     "RAG",
     "agent 記憶"
    ],
-   "status": "next"
+   "status": "current"
   }
  ]
 }
